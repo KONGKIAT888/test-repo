@@ -49,3 +49,7 @@ function addToCart(productId) {
   cart.push(productId);
   localStorage.setItem("cart", JSON.stringify(cart));
 }
+
+function cartCount() {
+  return JSON.parse(localStorage.getItem("cart") || "[]").length;
+}
