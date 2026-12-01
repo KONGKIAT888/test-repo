@@ -31,3 +31,7 @@ spinner.hidden = true;
 function formatPrice(value) {
   return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(value);
 }
+
+document.addEventListener("keydown", (e) => {
+  if (e.key === "t") toggleTheme();
+});
