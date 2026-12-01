@@ -11,3 +11,5 @@ assert(cartCount() === 0, "cart starts empty");
 assert(formatPrice(0) === "$0.00", "zero price formats");
 
 assert(formatPrice(1234.5) === "$1,234.50", "thousands separator");
+
+assert(typeof isDark === "function", "isDark exists");
