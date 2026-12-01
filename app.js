@@ -58,3 +58,8 @@ function updateCartBadge() {
   document.getElementById("cart-badge").textContent = cartCount();
 }
 updateCartBadge();
+
+document.getElementById("products").addEventListener("click", (e) => {
+  if (e.target.tagName === "BUTTON") addToCart(1);
+  updateCartBadge();
+});
