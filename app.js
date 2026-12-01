@@ -41,3 +41,5 @@ window.addEventListener("error", (e) => {
 });
 
 export { formatPrice, toggleTheme };
+
+const API_BASE = "/api";
