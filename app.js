@@ -19,7 +19,7 @@ function toggleTheme() {
 function renderProducts(products) {
   const grid = document.getElementById("products");
   grid.innerHTML = products
-    .map((p) => `<div class="card"><h3>${p.name}</h3><p>$${p.price}</p><button>Buy</button></div>`)
+    .map((p) => `<div class="card"><h3>${p.name}</h3><p>${formatPrice(p.price)}</p><button>Buy</button></div>`)
     .join("");
 }
 
