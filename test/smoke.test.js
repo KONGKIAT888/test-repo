@@ -1,0 +1,7 @@
+// lightweight harness (no test framework yet)
+function assert(cond, msg) {
+  if (!cond) { console.error("FAIL:", msg); process.exitCode = 1; }
+  else console.log("ok:", msg);
+}
+
+assert(typeof formatPrice === "function", "formatPrice exists");
