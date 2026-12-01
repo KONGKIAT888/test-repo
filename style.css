@@ -31,3 +31,12 @@ button {
   color: #fff;
   cursor: pointer;
 }
+
+.card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 16px;
+  margin: 16px 24px;
+  max-width: 280px;
+}
