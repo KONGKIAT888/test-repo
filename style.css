@@ -93,3 +93,5 @@ footer {
   font-size: 12px;
   text-align: center;
 }
+
+.hero h2 { margin-top: 0; }
