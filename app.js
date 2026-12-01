@@ -11,3 +11,7 @@ async function loadProducts() {
 }
 
 loadProducts().catch((err) => console.error(err));
+
+function toggleTheme() {
+  document.body.classList.toggle("dark");
+}
