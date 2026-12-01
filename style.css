@@ -80,3 +80,5 @@ footer {
   text-align: center;
   color: #777;
 }
+
+.card button { width: 100%; }
