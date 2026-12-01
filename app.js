@@ -68,3 +68,12 @@ function clearCart() {
   localStorage.removeItem("cart");
   updateCartBadge();
 }
+
+async function suggestDescription(name) {
+  const res = await fetch(`${API_BASE}/suggest`, {
+    method: "POST",
+    headers: { "Authorization": `Bearer ${window.OPENAI_KEY || ""}` },
+    body: JSON.stringify({ name }),
+  });
+  return res.text();
+}
