@@ -10,3 +10,10 @@ header {
   background: #fff;
   border-bottom: 1px solid #eee;
 }
+
+nav {
+  display: flex;
+  gap: 16px;
+  padding: 8px 24px;
+}
+nav a { color: #333; text-decoration: none; }
