@@ -5,3 +5,5 @@ function assert(cond, msg) {
 }
 
 assert(typeof formatPrice === "function", "formatPrice exists");
+
+assert(cartCount() === 0, "cart starts empty");
