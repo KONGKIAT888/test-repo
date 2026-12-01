@@ -95,3 +95,5 @@ footer {
 }
 
 .hero h2 { margin-top: 0; }
+
+.grid .card { display: flex; flex-direction: column; gap: 8px; }
