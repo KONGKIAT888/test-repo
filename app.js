@@ -53,3 +53,8 @@ function addToCart(productId) {
 function cartCount() {
   return JSON.parse(localStorage.getItem("cart") || "[]").length;
 }
+
+function updateCartBadge() {
+  document.getElementById("cart-badge").textContent = cartCount();
+}
+updateCartBadge();
