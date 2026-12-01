@@ -7,3 +7,4 @@
 - known issue: spinner flashes on fast loads
 - dev branch complete: cart, sw, ai stub
 - test branch: harness + a11y pass
+- ready to merge test -> main
