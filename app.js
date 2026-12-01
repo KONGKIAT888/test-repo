@@ -87,3 +87,8 @@ if ("serviceWorker" in navigator) {
 function isDark() {
   return document.body.classList.contains("dark");
 }
+
+function debounce(fn, ms) {
+  let t;
+  return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), ms); };
+}
