@@ -4,3 +4,4 @@
 - theme toggle shortcut: press "t"
 - feature branch: dark mode + product grid
 - dev: cart persists in localStorage
+- known issue: spinner flashes on fast loads
