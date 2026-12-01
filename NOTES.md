@@ -2,3 +2,4 @@
 
 - keep env vars in .env during dev
 - theme toggle shortcut: press "t"
+- feature branch: dark mode + product grid
