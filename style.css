@@ -17,3 +17,8 @@ nav {
   padding: 8px 24px;
 }
 nav a { color: #333; text-decoration: none; }
+
+.hero {
+  padding: 48px 24px;
+  background: #eef4ff;
+}
