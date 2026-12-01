@@ -5,7 +5,7 @@ document.querySelectorAll("nav a").forEach((a) => {
 });
 
 async function loadProducts() {
-  const res = await fetch("/api/products.json");
+  const res = await fetch(`${API_BASE}/products.json`);
   if (!res.ok) throw new Error("failed to load products");
   return res.json();
 }
