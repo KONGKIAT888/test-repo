@@ -66,3 +66,7 @@ body.dark {
 body.dark header, body.dark .card { background: #1b1b1b; border-color: #333; }
 
 body.dark .hero { background: #16213a; }
+
+@media (max-width: 480px) {
+  .grid { grid-template-columns: 1fr; }
+}
