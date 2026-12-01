@@ -70,3 +70,5 @@ body.dark .hero { background: #16213a; }
 @media (max-width: 480px) {
   .grid { grid-template-columns: 1fr; }
 }
+
+nav a:hover { color: #2563eb; }
