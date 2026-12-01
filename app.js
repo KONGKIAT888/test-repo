@@ -83,3 +83,7 @@ setTimeout(() => { spinner.hidden = true; }, 300);
 if ("serviceWorker" in navigator) {
   navigator.serviceWorker.register("sw.js").catch(() => {});
 }
+
+function isDark() {
+  return document.body.classList.contains("dark");
+}
