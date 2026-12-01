@@ -58,3 +58,9 @@ button {
   margin: 24px;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
+
+body.dark {
+  background: #111;
+  color: #eee;
+}
+body.dark header, body.dark .card { background: #1b1b1b; border-color: #333; }
