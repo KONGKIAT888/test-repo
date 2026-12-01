@@ -15,3 +15,10 @@ loadProducts().catch((err) => console.error(err));
 function toggleTheme() {
   document.body.classList.toggle("dark");
 }
+
+function renderProducts(products) {
+  const grid = document.getElementById("products");
+  grid.innerHTML = products
+    .map((p) => `<div class="card"><h3>${p.name}</h3><p>$${p.price}</p><button>Buy</button></div>`)
+    .join("");
+}
