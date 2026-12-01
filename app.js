@@ -63,3 +63,8 @@ document.getElementById("products").addEventListener("click", (e) => {
   if (e.target.tagName === "BUTTON") addToCart(1);
   updateCartBadge();
 });
+
+function clearCart() {
+  localStorage.removeItem("cart");
+  updateCartBadge();
+}
