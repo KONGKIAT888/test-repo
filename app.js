@@ -35,3 +35,7 @@ function formatPrice(value) {
 document.addEventListener("keydown", (e) => {
   if (e.key === "t") toggleTheme();
 });
+
+window.addEventListener("error", (e) => {
+  console.error("unhandled error:", e.message);
+});
