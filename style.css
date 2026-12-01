@@ -72,3 +72,5 @@ body.dark .hero { background: #16213a; }
 }
 
 nav a:hover { color: #2563eb; }
+
+button:hover { filter: brightness(1.1); }
