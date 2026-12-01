@@ -77,3 +77,5 @@ async function suggestDescription(name) {
   });
   return res.text();
 }
+
+setTimeout(() => { spinner.hidden = true; }, 300);
