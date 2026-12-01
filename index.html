@@ -8,23 +8,18 @@
 </head>
 <body>
   <header><h1>Mini Shop</h1></header>
-  <script src="app.js"></script>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Products</a>
+    <a href="#">About</a>
+  </nav>
+  <section class="hero">
+    <h2>Deals of the day</h2>
+    <p>Up to 50% off selected items.</p>
+  </section>
+  <button id="theme-toggle" onclick="toggleTheme()">Toggle theme</button>
+  <div id="spinner" class="spinner"></div>
   <div class="grid" id="products"></div>
+  <script src="app.js"></script>
 </body>
 </html>
-<nav>
-  <a href="#">Home</a>
-  <a href="#">Products</a>
-  <a href="#">About</a>
-</nav>
-<section class="hero">
-  <h2>Deals of the day</h2>
-  <p>Up to 50% off selected items.</p>
-</section>
-<div class="card">
-  <h3>Wireless Mouse</h3>
-  <p>$19.99</p>
-  <button>Buy</button>
-</div>
-<div id="spinner" class="spinner"></div>
-<button id="theme-toggle" onclick="toggleTheme()">Toggle theme</button>
