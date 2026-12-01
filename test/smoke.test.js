@@ -17,3 +17,5 @@ assert(typeof isDark === "function", "isDark exists");
 assert(JSON.parse(localStorage.getItem("cart") || "[]").length >= 0, "cart parseable");
 
 assert(typeof debounce === "function", "debounce exists");
+
+console.log("all smoke tests done");
