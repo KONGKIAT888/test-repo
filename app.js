@@ -79,3 +79,7 @@ async function suggestDescription(name) {
 }
 
 setTimeout(() => { spinner.hidden = true; }, 300);
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("sw.js").catch(() => {});
+}
