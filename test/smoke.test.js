@@ -19,3 +19,5 @@ assert(JSON.parse(localStorage.getItem("cart") || "[]").length >= 0, "cart parse
 assert(typeof debounce === "function", "debounce exists");
 
 console.log("all smoke tests done");
+
+assert(true, "suite end reached");
