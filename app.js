@@ -9,3 +9,5 @@ async function loadProducts() {
   if (!res.ok) throw new Error("failed to load products");
   return res.json();
 }
+
+loadProducts().catch((err) => console.error(err));
