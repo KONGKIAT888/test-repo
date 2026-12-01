@@ -64,3 +64,5 @@ body.dark {
   color: #eee;
 }
 body.dark header, body.dark .card { background: #1b1b1b; border-color: #333; }
+
+body.dark .hero { background: #16213a; }
