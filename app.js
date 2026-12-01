@@ -22,3 +22,5 @@ function renderProducts(products) {
     .map((p) => `<div class="card"><h3>${p.name}</h3><p>$${p.price}</p><button>Buy</button></div>`)
     .join("");
 }
+
+loadProducts().then(renderProducts).catch(console.error);
