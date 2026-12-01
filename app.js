@@ -39,3 +39,5 @@ document.addEventListener("keydown", (e) => {
 window.addEventListener("error", (e) => {
   console.error("unhandled error:", e.message);
 });
+
+export { formatPrice, toggleTheme };
