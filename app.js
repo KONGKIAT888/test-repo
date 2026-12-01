@@ -92,3 +92,5 @@ function debounce(fn, ms) {
   let t;
   return (...args) => { clearTimeout(t); t = setTimeout(() => fn(...args), ms); };
 }
+
+const debouncedLoad = debounce(loadProducts, 250);
