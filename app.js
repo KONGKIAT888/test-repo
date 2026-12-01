@@ -27,3 +27,7 @@ loadProducts().then(renderProducts).catch(console.error);
 
 const spinner = document.getElementById("spinner");
 spinner.hidden = true;
+
+function formatPrice(value) {
+  return new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" }).format(value);
+}
