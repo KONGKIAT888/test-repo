@@ -24,3 +24,6 @@ function renderProducts(products) {
 }
 
 loadProducts().then(renderProducts).catch(console.error);
+
+const spinner = document.getElementById("spinner");
+spinner.hidden = true;
